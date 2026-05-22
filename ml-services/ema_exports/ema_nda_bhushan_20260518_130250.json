@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-05-18 13:02:50",
+  "subject": {
+    "name": "Bhushan",
+    "user_type": "nda",
+    "user_type_label": "NDA Cadet"
+  },
+  "assessment": {
+    "model": "DPBM-1",
+    "overall_score": 73.0,
+    "section_scores": {
+      "discipline": 60,
+      "emotional": 72,
+      "initiative": 80,
+      "motivation": 80
+    },
+    "band": "Mid Range Stability",
+    "severity": null,
+    "pattern": "Value Present but Structure Weak",
+    "risk_flags": [],
+    "risk_flag_count": 0
+  },
+  "feedback_snapshot": {
+    "overall": "Behavioural steadiness varies depending on context, stress, or external feedback. This is a critical band — the gap between where you are and high stability is closeable with structured effort. Focus on the dimension with the lowest score as your immediate lever for improvement.",
+    "pattern": "Service identity is genuine — the demands of defence are understood and identified with. However, structured behavioural discipline is inconsistent, meaning values are not yet expressed through daily action. Character without conduct is potential — build habits that make values visible under evaluation.",
+    "sections": {
+      "discipline": "Discipline is partially present but benefits from stricter daily anchoring and reduced exception-making.",
+      "emotional": "Emotional control is inconsistent — work on recognising reactive triggers before they affect performance.",
+      "initiative": "Initiative is a visible strength — action is taken without prompting and ownership is assumed confidently.",
+      "motivation": "Motivational identity is strong — sense of service purpose is clear and internally driven."
+    }
+  },
+  "mi_handoff": {
+    "session_mode": "defence_cadet",
+    "use_standard_mi_focus": true,
+    "primary_focus_choice": "3",
+    "primary_focus_label": "Discipline and Routine Building",
+    "secondary_focus_choices": [
+      "2",
+      "1"
+    ],
+    "secondary_focus_labels": [
+      "Handling Setbacks and Failures",
+      "Motivation to Join Defence"
+    ],
+    "focus_rationale": "Primary MI focus 'Discipline and Routine Building' was selected from EMA pattern 'Value Present but Structure Weak' and section scores (weakest: discipline, 60%).",
+    "context_summary": "NDA Cadet completed DPBM-1 with overall stability 73% (Mid Range Stability). Dominant pattern: Value Present but Structure Weak. Lowest area: discipline (60%).",
+    "tone_guidance": "Use standard defence-cadet MI. Reflect ambivalence about preparation without lecturing. Affirm effort where EMA shows strength; explore gaps gently where scores are lower.",
+    "section_priority": [
+      "discipline",
+      "emotional",
+      "initiative",
+      "motivation"
+    ],
+    "section_scores_detail": [
+      "Discipline: 60% (moderate)",
+      "Emotional: 72% (moderate)",
+      "Initiative: 80% (strong)",
+      "Motivation: 80% (strong)"
+    ],
+    "caution_flags": []
+  }
+}

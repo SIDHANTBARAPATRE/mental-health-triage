@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-05-18 19:38:33",
+  "subject": {
+    "name": "Bhushan",
+    "user_type": "nda",
+    "user_type_label": "NDA Cadet"
+  },
+  "assessment": {
+    "model": "DPBM-1",
+    "overall_score": 80.0,
+    "section_scores": {
+      "discipline": 80,
+      "emotional": 80,
+      "initiative": 80,
+      "motivation": 80
+    },
+    "band": "Moderate-High Stability",
+    "severity": null,
+    "pattern": "General Stability Profile",
+    "risk_flags": [],
+    "risk_flag_count": 0
+  },
+  "feedback_snapshot": {
+    "overall": "Your baseline is stable with only minor areas of variability that are well within manageable range. Discipline and stress management are consistently present, though some situational inconsistency appears. Focused effort on your weaker dimension will push you firmly into high-stability territory.",
+    "pattern": "Behavioural and motivational dimensions are reasonably aligned with no sharp imbalances detected. This profile reflects an integrated baseline — discipline, emotion, initiative, and motivation are working together. The focus now should be on raising the floor across all sections rather than correcting any single weakness.",
+    "sections": {
+      "discipline": "Discipline is a core strength — routine adherence reflects genuine self-regulation.",
+      "emotional": "Emotional regulation is strong — stress and criticism are managed with composure and recovery speed.",
+      "initiative": "Initiative is a visible strength — action is taken without prompting and ownership is assumed confidently.",
+      "motivation": "Motivational identity is strong — sense of service purpose is clear and internally driven."
+    }
+  },
+  "mi_handoff": {
+    "session_mode": "defence_cadet",
+    "use_standard_mi_focus": true,
+    "primary_focus_choice": "1",
+    "primary_focus_label": "Motivation to Join Defence",
+    "secondary_focus_choices": [
+      "2",
+      "3"
+    ],
+    "secondary_focus_labels": [
+      "Handling Setbacks and Failures",
+      "Discipline and Routine Building"
+    ],
+    "focus_rationale": "Primary MI focus 'Motivation to Join Defence' was selected from EMA pattern 'General Stability Profile' and section scores (weakest: discipline, 80%).",
+    "context_summary": "NDA Cadet completed DPBM-1 with overall stability 80% (Moderate-High Stability). Dominant pattern: General Stability Profile. Lowest area: discipline (80%).",
+    "tone_guidance": "Use standard defence-cadet MI. Reflect ambivalence about preparation without lecturing. Affirm effort where EMA shows strength; explore gaps gently where scores are lower.",
+    "section_priority": [
+      "discipline",
+      "emotional",
+      "initiative",
+      "motivation"
+    ],
+    "section_scores_detail": [
+      "Discipline: 80% (strong)",
+      "Emotional: 80% (strong)",
+      "Initiative: 80% (strong)",
+      "Motivation: 80% (strong)"
+    ],
+    "caution_flags": []
+  }
+}

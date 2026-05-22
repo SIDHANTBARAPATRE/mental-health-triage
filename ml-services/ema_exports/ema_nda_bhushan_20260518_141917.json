@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-05-18 14:19:17",
+  "subject": {
+    "name": "Bhushan",
+    "user_type": "nda",
+    "user_type_label": "NDA Cadet"
+  },
+  "assessment": {
+    "model": "DPBM-1",
+    "overall_score": 60.0,
+    "section_scores": {
+      "discipline": 60,
+      "emotional": 60,
+      "initiative": 60,
+      "motivation": 60
+    },
+    "band": "Lower-Mid Stability",
+    "severity": null,
+    "pattern": "General Stability Profile",
+    "risk_flags": [],
+    "risk_flag_count": 0
+  },
+  "feedback_snapshot": {
+    "overall": "Behavioural consistency is not yet reliably present across all four dimensions assessed. Lower-mid profiles often reflect effort without structured backing — energy is present but not yet harnessed. Identify one section to stabilise first; systemic improvement follows incremental anchoring.",
+    "pattern": "Behavioural and motivational dimensions are reasonably aligned with no sharp imbalances detected. This profile reflects an integrated baseline — discipline, emotion, initiative, and motivation are working together. The focus now should be on raising the floor across all sections rather than correcting any single weakness.",
+    "sections": {
+      "discipline": "Discipline is partially present but benefits from stricter daily anchoring and reduced exception-making.",
+      "emotional": "Emotional control is inconsistent — work on recognising reactive triggers before they affect performance.",
+      "initiative": "Initiative is emerging but tends to hesitate — start with smaller, daily proactive actions to build the habit.",
+      "motivation": "Motivation is present but inconsistent — reconnect daily with the specific reason this path was chosen."
+    }
+  },
+  "mi_handoff": {
+    "session_mode": "defence_cadet",
+    "use_standard_mi_focus": true,
+    "primary_focus_choice": "3",
+    "primary_focus_label": "Discipline and Routine Building",
+    "secondary_focus_choices": [
+      "2",
+      "1"
+    ],
+    "secondary_focus_labels": [
+      "Handling Setbacks and Failures",
+      "Motivation to Join Defence"
+    ],
+    "focus_rationale": "Primary MI focus 'Discipline and Routine Building' was selected from EMA pattern 'General Stability Profile' and section scores (weakest: discipline, 60%).",
+    "context_summary": "NDA Cadet completed DPBM-1 with overall stability 60% (Lower-Mid Stability). Dominant pattern: General Stability Profile. Lowest area: discipline (60%).",
+    "tone_guidance": "Use standard defence-cadet MI. Reflect ambivalence about preparation without lecturing. Affirm effort where EMA shows strength; explore gaps gently where scores are lower.",
+    "section_priority": [
+      "discipline",
+      "emotional",
+      "initiative",
+      "motivation"
+    ],
+    "section_scores_detail": [
+      "Discipline: 60% (moderate)",
+      "Emotional: 60% (moderate)",
+      "Initiative: 60% (moderate)",
+      "Motivation: 60% (moderate)"
+    ],
+    "caution_flags": []
+  }
+}
